@@ -1,0 +1,88 @@
+<!--Isabela Teck-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drinks</title>
+    <!--Style sheet-->
+    <link rel="stylesheet" href="final-project-rest.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>Delicious Sweet and Savory Drinks</h1>
+  <p class="tagline">Time to celebrate the years with traditional Hispanic beverages</p>
+    <!--Connect to homepage-->
+    <nav>
+     <a href="final index.html">← Back to Home</a>
+    </nav>
+</header>
+<!--put the drinks into page-->
+<main>
+  <section class="drinks-section">
+    <h2 class="drinks-title">🍹 Festive Drinks Menu 🍹</h2>
+    <div class="drinks-list">
+      <div class="drink-card">
+        <img src="Horchata.jpg" alt="Horchata">
+        <h3>Horchata🍚🥛</h3>
+        <p>A refreshing rice-based drink with cinnamon.</p>
+      </div>
+      <div class="drink-card">
+        <img src="Agua de Jamaica.jpg" alt="Agua de Jamaica">
+        <h3>Agua de Jamaica🌺</h3>
+        <p>Hibiscus flower tea served chilled and sweet.</p>
+      </div>
+      <div class="drink-card">
+    <img src="Champurrado.jpg" alt="Champurrado">
+    <h3> Champurrado 🍫</h3>
+        <p>A warm and thick Mexican chocolate-based atole, perfect for winter.</p>
+      </div>
+      <div class="drink-card">
+        <img src="sodapop.jpg" alt="Jarritos soda">
+        <h3>Mexican Soda🥤</h3>
+        <p>Colorful, bubbly sodas with fruity flavors.</p>
+      </div>
+    </div>
+    <!--the recipe cards for the drink page-->
+    <div id="drink-recipe" class="drink-recipe-card">
+  <h3 id="recipe-title">Drink Name</h3>
+  <p id="recipe-details">This is where the recipe details will appear.</p>
+  <button onclick="closeRecipe()">Close</button>
+</div>
+  </section>
+
+</main>
+
+  <!-- Age Validation -->
+  <h2>Age Check for Special Drinks</h2>
+  <form id="ageForm">
+    <label for="drinkAge">Enter your age:</label>
+    <input type="number" id="drinkAge" name="drinkAge" required min="0">
+    <button type="submit">Get Drink</button>
+  </form>
+
+  <div id="drinkMessage"></div>
+
+  <!-- Recipe Popup Card -->
+  <div id="drinkRecipeCard" class="drink-recipe-card">
+    <h3 id="drinkRecipeTitle"></h3>
+    <div id="drinkRecipeContent"></div>
+    <button onclick="closeDrinkRecipe()">Close</button>
+  </div>
+<!--Music input/sound -->
+  <h2>🎶 An song for those hard days</h2>
+  <audio id="backgroundMusic" loop>
+    <source src="Saja Boys - Soda Pop (Lyrics) KPop Demon Hunters.mp3" type="audio/mpeg">
+  </audio>
+  <button id="playMusic">▶️ Start Music</button>
+  <button id="pauseMusic">⏸️ Stop Music</button>
+</main>
+<footer class="site-footer">
+  <p>© <span id="year"></span> Izzy's Hispanic Cuisine — Created by Isabela Teck</p>
+  <p class="music-credit">
+    🎶 "Soda Pop" by Saja Boys (from *KPop Demon Hunters*, Netflix, 2025), written by Vince, Kush, & Danny Chung; produced by 24, Dominsuk, & Ian Eisendrath.
+  </p>
+</footer>
+<script src="final-project-rest.js"></script>
+</body>
+</html>

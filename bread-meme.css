@@ -1,0 +1,214 @@
+/* Isabela Teck's bread page */
+/* Global Background */
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  color: #3e2c2c;
+  background: linear-gradient(-45deg, #fbe8d3, #f7d9d9, #fbe8d3, #fff3e6);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  overflow-x: hidden;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* The Header */
+.site-header {
+  text-align: center;
+  padding: 2rem;
+  background-color: rgba(255, 245, 230, 0.8);
+  border-bottom: 4px solid #c97c5d;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+  position: relative;
+}
+/* Navigation */
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  background: #3c0080;
+  padding: 8px 15px;
+  margin: 0 5px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+/*sparkle for my header*/
+.site-header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: rgba(255, 250, 240, 0.9);
+  border-bottom: 4px solid #ffcc70;
+  border-radius: 0 0 25px 25px;  
+  position: relative;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+}
+
+.site-header h1 {
+  font-size: 2.8rem;
+  color: #8b4513;
+  margin: 0;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.5rem;
+}
+
+/* The header ribbon underline */
+.site-header h1::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 6px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #ffb347, #ffcc33, #ff9966);
+}
+
+.site-header p {
+  font-style: italic;
+  color: #5c3c2e;
+  margin-top: 0.5rem;
+}
+
+/* The Bread Display */
+.container {
+  padding: 2rem;
+}
+
+.bread {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.bread figure {
+  background: #fffaf3;
+  border: 2px solid #e6b17e;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.bread figure:hover {
+  transform: scale(1.05);
+  background-color: #fef2e6;
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+}
+
+.bread img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.bread figcaption {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #5c3c2e;
+}
+
+/* Recipe Card Popup */
+.recipe-card {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fffdf7;
+  border: 3px solid #c97c5d;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 320px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.recipe-card h3 {
+  margin-top: 0;
+  color: #8b4513;
+}
+
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #a33;
+}
+
+/* Our Meme */
+#meme-container {
+  margin-top: 2rem;
+  text-align: center;
+  padding-bottom: 3rem;  
+}
+
+#meme {
+  position: relative;
+  left: 0;
+  width: 300px;   
+  height: auto;
+  border: 3px solid #c97c5d;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.25);
+}
+
+/* Buttons */
+.button-container button {
+  padding: 0.5rem 1.2rem;
+  margin: 0.3rem;
+  border: none;
+  border-radius: 8px;
+  background: #c97c5d;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.button-container button:hover {
+  background: #a65a41;
+  transform: scale(1.05);
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: rgba(255, 245, 230, 0.9);
+  margin-top: 2rem;
+  border-top: 2px solid #c97c5d;
+  font-size: 0.9rem;
+  color: #5c3c2e;
+}
+
+/* Festive Confetti Sparkle Effect */
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.3) 2px, transparent 2px);
+  background-size: 40px 40px;
+  animation: sparkle 6s linear infinite;
+  z-index: 0;
+}
+
+@keyframes sparkle {
+  from { background-position: 0 0; }
+  to { background-position: 40px 40px; }
+}
+

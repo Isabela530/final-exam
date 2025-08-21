@@ -1,0 +1,393 @@
+/*Isabela Teck Shared CSS for Drinks, Tacos, Hispanic Meals*/
+/* General layout */
+body {
+  font-family: "Trebuchet MS", sans-serif;
+  background: linear-gradient(135deg, #fd97d6, #fcb045, #0d68f0);
+  background-size: 300% 300%;
+  animation: gradientMove 10s ease infinite;
+  margin: 0;
+  padding: 0;
+  color: #2d2d2d;
+}
+
+/* Animated background */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Headers */
+header.site-header {
+  background: #0c0336;      
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+header h1 {
+  font-size: 2.5rem;
+  margin: 0;
+  text-shadow: 2px 2px #000;
+}
+}
+/* Navigation */
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  background: #008037;
+  padding: 8px 15px;
+  margin: 0 5px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #ffd700;
+  color: #000;
+}
+
+/* Section headings */
+h2, h3, h4 {
+  text-align: center;
+  color: #831111;
+  border-bottom: 3px dashed  #0c0336;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin: 1rem auto;
+}
+/* Drink Section */
+/* Drinks Section Layout */
+.drinks-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Individual Drink Card */
+.drink-card {
+  background: #fff;
+  border: 3px solid #008037;
+  border-radius: 15px;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.drink-card:hover {
+  transform: scale(1.05);
+}
+
+.drink-card img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* Recipe Popup under card */
+.drink-recipe-card {
+  display: none;
+  background: #fffaf0;
+  border: 3px dashed #ff6a00;
+  border-radius: 12px;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+  margin-top: 15px;
+  padding: 15px;
+  text-align: left;
+}
+
+/* Buttons */
+button {
+  background: #ff6a00;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin-top: 10px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffd700;
+  color: #000;
+}
+
+/* Age Validation Form */
+#age-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 2rem auto;
+  padding: 20px;
+  background: #fffaf0;
+  border: 3px solid #ff6a00;
+  border-radius: 15px;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+  max-width: 400px;
+}
+/* Drink Recipe Images inside Age Validation */
+#drinkRecipeCard img {
+  width: 75px;     /* make smaller */
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 10px; /* center the image and add spacing */
+}
+
+
+/* Age form image smaller */
+#age-form img {
+  width: 75px;   /* Adjust size */
+  height: auto;
+  margin-bottom: 15px;
+  border-radius: 12px;
+}
+
+/* Age result styling */
+#age-result {
+  margin-top: 1rem;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 10px;
+  max-width: 300px;
+}
+
+#age-result.okay {
+  background: #c6f6c6;
+  color: #006400;
+  border: 2px solid #008037;
+}
+
+#age-result.nope {
+  background: #ffd6d6;
+  color: #8b0000;
+  border: 2px solid #ff3b3f;
+}
+
+/* Taco-specific header for images + text */
+.taco-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0c0336; 
+  padding: 0;
+  min-height: 160px;
+  margin-bottom: 10px;
+}
+
+/* Equal-sized images for the header*/
+.taco-header .header-icon {
+  width: 160px;       
+  height: 160px;  
+  object-fit: cover; 
+}
+.taco-header .header-center {
+  flex: 1;                 
+  text-align: center;
+  color: white;
+}
+.taco-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px #000;
+}
+.taco-header .tagline {
+  font-style: italic;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+/* Tables for Tacos Page */
+table {
+  width: 80%;
+  margin: 1.5rem auto;
+  border-collapse: collapse;
+  border: 3px solid #4b15dd;
+  background: #fffaf0;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+th, td {
+  border: 2px solid #a504a5;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #25b618;
+  color: #000;
+  font-size: 1.2rem;
+}
+
+td img {
+  width: 120px;
+  border-radius: 12px;
+}
+/* Hispanic Meals special background */
+body.hispanic-meals {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f, #ff6f61);
+  background-size: 300% 300%;
+  animation: gradientMove 12s ease infinite;
+}
+
+/* Header style */
+.hispanic-header {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: white;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 12px;
+  margin: 1rem auto;
+  max-width: 900px;
+}
+
+.hispanic-header h1 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.hispanic-header .tagline {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+/* Meal Section Grid */
+.meal-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Meal Cards */
+.meal-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.meal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+}
+
+.meal-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.meal-card h3 {
+  margin: 0.8rem 0 0.5rem;
+}
+
+.meal-card button {
+  background: #ff6f61;
+  border: none;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.meal-card button:hover {
+  background: #e85a4f;
+}
+
+/* Recipe Popup */
+.meal-recipe-card {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  max-width: 600px;
+  width: 90%;
+  z-index: 1000;
+}
+
+.meal-recipe-card h3 {
+  margin-top: 0;
+}
+
+.meal-recipe-card button {
+  background: #ff6f61;
+  border: none;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.meal-recipe-card button:hover {
+  background: #e85a4f;
+}
+
+/* Dim background when popup shows */
+body.show-popup::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+}
+/* Buttons */
+button {
+  background: #0d11e7;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffd700;
+  color: #000;
+}
+
+/* Footer */
+footer {
+  background: #008037;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-top: 5px solid #3519d3;
+}
+
+footer p {
+  margin: 0;
+}
+/*music credit so not illegal*/
+.music-credit {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #ffd700;
+  margin-top: 6px;
+}
+.music-credit em {
+  color: #ff6a00;
+}

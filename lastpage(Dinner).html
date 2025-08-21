@@ -1,0 +1,75 @@
+<!-- Isabela Teck Hispanic Meals Page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Izzy's Hispanic Meals</title>
+  <!--The drink, tacos, and last page css-->
+  <link rel="stylesheet" href="final-project-rest.css">
+</head>
+<!--For rhe custom-made style of Hispanic Meals page-->
+<body class="hispanic-meals">
+
+  <!-- Header -->
+  <header class="hispanic-header">
+    <h1>Hispanic Meals</h1>
+    <p class="tagline">A taste of tradition and family recipes</p>
+  </header>
+
+  <!-- Navigation and the homepage link -->
+  <nav>
+    <a href="final index.html">← Back to Home</a>
+  </nav>
+
+  <!-- The Meal Section for the recipes-->
+  <section class="meal-section">
+    <div class="meal-card" onclick="showMealRecipe('paella')">
+      <img src="paella.jpg" alt="Paella">
+      <h3>Paella</h3>
+      <p>A Spanish rice dish with saffron, seafood, and vegetables.</p>
+      <button>See Recipe</button>
+    </div>
+
+    <div class="meal-card" onclick="showMealRecipe('arepas')">
+      <img src="arepas.jpg" alt="Arepas">
+      <h3>Arepas</h3>
+      <p>Cornmeal cakes stuffed with cheese, meat, or avocado.</p>
+      <button>See Recipe</button>
+    </div>
+
+    <div class="meal-card" onclick="showMealRecipe('tamales')">
+      <img src="tamales.jpg" alt="Tamales">
+      <h3>Tamales</h3>
+      <p>Masa dough filled with meats or veggies, wrapped in corn husks.</p>
+      <button>See Recipe</button>
+    </div>
+    <div class="meal-card" onclick="showMealRecipe('ceviche')">
+      <img src="ceviche.jpg" alt="ceviche">
+      <h3>ceviche</h3>
+      <p>Fresh fish cured in lime juice, mixed with onions, cilantro, and peppers.</p>
+      <button>See Recipe</button>
+    </div>
+    <div class="meal-card" onclick="showMealRecipe('arroz')">
+      <img src="arroz-con-pollo.jpg" alt="arroz con pollo">
+      <h3>Arroz Con Pollo</h3>
+      <p>A classic dish of rice cooked with chicken, spices, and vegetables.</p>
+      <button>See Recipe</button>
+    </div>
+  </section>
+
+  <!-- Recipe popup card -->
+  <div id="mealRecipeCard" class="meal-recipe-card">
+    <h3 id="mealRecipeTitle"></h3>
+    <div id="mealRecipeContent"></div>
+    <button onclick="closeMealRecipe()">Close</button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Izzy's Hispanic Cuisine — Created by Isabela Teck</p>
+  </footer>
+<!--Script-->
+  <script src="final-project-rest.js"></script>
+</body>
+</html>

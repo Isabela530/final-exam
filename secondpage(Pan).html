@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Izzy's Pan recipes</title>
+    <link rel="stylesheet" href="bread-meme.css">
+</head>
+<body>
+    <header class="site-header">
+    <h1>The Pans of life</h1>
+    <p>authentic Hispanic breads rescipe from torillas to pan de la muertos</p>
+         <nav>
+     <a href="final index.html">← Back to Home</a>
+    </nav>
+</header>
+</header>
+<main class="container">
+<h2>Popular but delious breads</h2>
+<section class="bread">
+    <figure onclick="showBreadRecipe('pan de los muertos')">
+        <img src="pan-de-los-muertos.jpg" alt="bread of the dead">
+        <figcaption><b>Pan de los Muertos</b> - The bread from our ancestors</figcaption>
+    </figure>
+
+    <figure onclick="showBreadRecipe('conchas')">
+        <img src="conchas.jpg" alt="sweetbread">
+        <figcaption><b>Concha</b> – A sweet and fluffy treat</figcaption>
+    </figure>
+
+    <figure onclick="showBreadRecipe('bolillos')">
+        <img src="bolillo.jpg" alt="rolls">
+        <figcaption><b>Bolillo</b> – Crispy and made perfect for sandwiches and rolls</figcaption>
+    </figure>
+
+    <figure onclick="showBreadRecipe('tortillas')">
+        <img src="tortillas.jpg" alt="tortillas">
+        <figcaption><b>Tortillas</b> - The perfect spoon for every bite</figcaption>
+    </figure>
+   </section>
+  <div id="breadRecipeCard" class="recipe-card hidden">
+    <span id="closeBreadCard" class="close-btn" onclick="closeBreadRecipe()">×</span>
+    <h3 id="breadRecipeTitle"></h3>
+    <div id="breadRecipeContent"></div>
+</div>
+<section>
+    <h4>Meme Fun!</h4>
+            <div id="meme-container">
+                <img id="meme" src="bread-meme.jpg" alt="Bread Meme">
+            </div>
+           <div class="button-container">
+    <button id="startBtn" type="button">Start</button>
+    <button id="stopBtn" type="button">Stop</button>
+</div>
+</section>
+</main>
+ <footer class="site-footer">
+    <p>© <span id="year"></span> Izzy's Hispanic Cuisine — Created by Isabela Teck</p>
+    <script src="bread-meme.js"></script>
+ </footer>
+</body>
+</html>

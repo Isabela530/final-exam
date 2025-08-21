@@ -1,0 +1,166 @@
+/*Isabela Teck dessert page*/
+/* Body & Background */
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: #7a9daa;
+    text-align: center;
+    padding: 20px;
+    color: #4d2600;
+}
+
+/* Header */
+header h1 {
+    color: #f5f5f8;
+    font-family: 'Cursive', sans-serif;
+    font-size: 2.5em;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px #b840ae;
+}
+
+header .tagline {
+    font-style: italic;
+    color: peachpuff;
+    font-size: 1.2em;
+    text-shadow: #f57c00;
+}
+
+/* Confetti */
+.confetti-container {
+    position: relative;
+    height: 30px;
+    margin-top: 10px;
+}
+
+.confetti {
+    display: inline-block;
+    font-size: 1.5em;
+    animation: float 3s ease-in-out infinite;
+    margin: 0 3px;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(15deg); }
+}
+
+/* Navigation */
+nav a {
+    text-decoration: none;
+    color: #daeff1;
+    font-weight: bold;
+    margin-top: 10px;
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: #10abc7;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #4fc7ff;
+    color: #4d1706;
+}
+
+/* Dessert Section */
+.desserts {
+    margin: 30px 0;
+}
+
+.desserts figure {
+    display: inline-block;
+    margin: 15px;
+    cursor: pointer;
+    position: relative;
+    border: 2px dashed #f89d82;
+    border-radius: 15px;
+    background-color: #fff8e1;
+    padding: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.desserts figure:hover {
+    transform: scale(1.05) rotate(-1deg);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.desserts img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+/* Recipe Card */
+.recipe-card {
+    display: none;
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 260px;
+    background: #f7f0e7;
+    border: 3px solid #1b1fdf;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    z-index: 10;
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.close-btn {
+    float: right;
+    font-size: 18px;
+    font-weight: bold;
+    color: #d32f2f;
+    cursor: pointer;
+}
+
+.recipe-title {
+    margin-top: 0;
+    color: #096e16;
+    font-family: 'Cursive', sans-serif;
+}
+
+.recipe-content {
+    font-size: 14px;
+    color: #392e4e;
+}
+
+/* Guessing Game */
+section h4 {
+    color: #e619a9;
+    font-size: 4em;
+    text-shadow: 2px 2px #fff3e0;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #1131e2;
+    background-color: #ff80f4;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #9cddf7;
+    color: #050505;
+}
+
+/* Message for game */
+.message {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 2em;
+}
+
+/* Footer */
+footer p {
+    margin-top: 50px;
+    font-size: 0.9em;
+    color: #416d48;
+}

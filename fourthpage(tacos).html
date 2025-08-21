@@ -1,0 +1,88 @@
+<!--Isabela Teck taco page-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Izzy's ethinic Tacos</title>
+    <!--The css for drinks, tacos, and meals pages-->
+    <link rel="stylesheet" href="final-project-rest.css">
+</head>
+<!--The body and header class-->
+  <body class="taco-page">
+<header class="taco-header">
+  <!--The left cat image-->
+  <img src="taco-left.png" alt="Taco Left" class="header-icon">
+  <!--Our header-->
+  <div class="header-center">
+    <h1>Let there be tacos</h1>
+    <p class="tagline">For all those tacos tuesday or anyday! authentic tacos</p>
+  </div>
+  <!--The right cat image-->
+  <img src="taco-right.jpg" alt="Taco Right" class="header-icon">
+</header>
+<!--Our homepage link-->
+   <nav>
+     <a href="final index.html">← Back to Home</a>
+    </nav>
+
+ <section>
+    <!--Enter the table for tacos-->
+      <h2>Tacos please,</h2>
+      <table class="taco-table">
+        <thead>
+          <tr>
+            <th>Taco</th>
+            <th>Description</th>
+            <th>Image</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Taco al Pastor</strong></td>
+            <td>Marinated spice pork (garlic,chili,onion,salt,peppers,lime juice, crushed peppers) cooked on a spit,  with pineapple/pinnaple juice,or orange/orange juice,and served pineapple, onion and cilantro.</td>
+            <td><img src="Taco al Pastor.jpg" alt="Taco al Pastor" width="120"></td>
+             </tr>
+          <tr>
+            <td><strong>Carne Asada Taco</strong></td>
+            <td>Grilled beef strips (salted,peper,onion,garlic,crushed chili peppers) topped with onions, cilantro, and a squeeze of lime.</td>
+            <td><img src="Carne Asada Taco.jpg" alt="Carne Asada Taco" width="120"></td>
+          </tr>
+          <tr>
+            <td><strong>Taco de Barbacoa</strong></td>
+            <td>Slow-cooked, tender beef seasoned with traditional spices, often served with consommé.</td>
+            <td><img src="Taco de Barbacoa.jpg" alt="Taco de Barbacoa" width="120"></td>
+          </tr>
+          <tr>
+            <td><strong>Taco de Pescado</strong></td>
+            <td>Battered or grilled fish(seasoned with lemon,salt,pepper,goya) topped with fresh avocado, cabbage slaw, crema, and green salsa.</td>
+            <td><img src="Taco de Pescado.jpg" alt="Fish Taco" width="120"></td>
+          </tr>
+        </tbody>
+        </table>
+    </section>
+    <!--The palindrome-->
+<main class="container">
+    <section>
+        <h2>Taco Cats palindromes checker</h2>
+         <!--An cute picture-->
+    <img src="taco-cats.jpg" 
+         alt="Mirror Icon"  class="pal-img" width="80">
+ 
+ <!--The form for the palindrome-->
+        <form onsubmit="checkPalindrome(event)">
+            <label for="palindromeInput">Enter a word or phrase:</label>
+            <input type="text" id="palindromeInput" required>
+            <input type="submit" value="Check">
+        </form>
+        <div id="palindromeMessage" class="message" style="margin-top:10px; font-weight:bold;"></div>
+    </section>
+</main>
+<!--The footer-->
+ <footer class="site-footer">
+ <p>© <span id="year"></span> Izzy's Hispanic Cuisine — Created by Isabela Teck</p>
+</footer>
+<!--The java script link-->
+<script src="final-project-rest.js"></script>
+</body>
+</html>

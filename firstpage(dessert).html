@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Izzy's Hispanic Sweet Treats</title>
+    <link rel="stylesheet" href="dessertpage.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Hispanic Desserts</h1>
+        
+        <p class="tagline">Indulge in traditional desserts from Hispanic kitchens</p>
+            <p>Sweet Treats from Your Next Door Neighbors</p>
+        <nav>
+            <a href="final index.html">← Back to Home</a>
+        </nav>
+        <div class="confetti-container">
+            <span class="confetti">🎊</span>
+            <span class="confetti">🎉</span>
+            <span class="confetti">🌸</span>
+            <span class="confetti">🌵</span>
+            <span class="confetti">🍬</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="desserts">
+            <h2>Our Sweet Treats</h2>
+            <figure onclick="showRecipe('flan')">
+                <img src="dessert-flan.jpg" alt="flan">
+                <figcaption>
+                    <strong>A sweet caramel flan will make your life better 🍯</strong>
+                </figcaption>
+            </figure>
+            <figure onclick="showRecipe('churros')">
+                <img src="dessert-churros.jpg" alt="churros">
+                <figcaption>
+                    <strong>Life without churros? Oh my! 🌟</strong>
+                </figcaption>
+            </figure>
+            <figure onclick="showRecipe('tres')">
+                <img src="dessert-tres leches.jpg" alt="tres leches cake">
+                <figcaption>
+                    <strong>"We do not speak of tres" – Fernand 🍰</strong>
+                </figcaption>
+            </figure>
+        </section>
+
+        <div id="recipeCard" class="recipe-card">
+            <span class="close-btn" onclick="closeRecipe()">×</span>
+            <h3 id="recipeTitle"></h3>
+            <div id="recipeContent"></div>
+        </div>
+
+        <section>
+            <h4>Guess how many churros!</h4>
+            <p>Guess how many churros the wolf has?</p>
+            <p>Pick a number between 1 and 10. see if you can out smart the big bad wolf!</p>
+            <form onsubmit="return handleGuessSubmit(event)">
+                <label for="guess">Enter your guess:</label>
+                <input id="guess" name="guess" type="number" min="1" max="10" required />
+                <button type="submit">Submit</button>
+            </form>
+            <div id="guessMessage" class="message"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Izzy's Hispanic Cuisine— Created by Isabela Teck </p>
+    </footer>
+
+    <script src="firstpage-dessert.js"></script>
+</body>
+</html>
+
